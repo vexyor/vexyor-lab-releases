@@ -8,20 +8,12 @@ Take the installer from the [latest release](https://github.com/vexyor/vexyor-la
 
 | System | File |
 |---|---|
-| Windows 10 / 11, 64-bit | `VXY-LAB-<version>-Setup-win-x64.exe` |
+| Windows 10 / 11, 64-bit | the file ending in `-Setup-win-x64.exe` |
 | Mac, Linux | coming later |
 
-## Check the file before you run it
+## Install
 
-Each release lists the installer's SHA-256 checksum, and so does the Downloads tab on www.vexyor.com. In PowerShell:
-
-```
-Get-FileHash "$env:USERPROFILE\Downloads\VXY-LAB-<version>-Setup-win-x64.exe" -Algorithm SHA256
-```
-
-The result must be exactly that checksum. If it differs, delete the file and do not run it.
-
-The installer installs for your Windows user only and needs no administrator rights. It does not carry a publisher certificate yet, so Windows may show "Windows protected your PC": once the checksum matches, choose More info, then Run anyway.
+Run the installer. It installs for your Windows user only and needs no administrator rights. Windows may ask for confirmation the first time: choose More info, then Run anyway.
 
 ## What is in this repository
 
