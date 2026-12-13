@@ -9,15 +9,22 @@ Take the installer from the [latest release](https://github.com/vexyor/vexyor-la
 | System | File |
 |---|---|
 | Windows 10 / 11, 64-bit | the file ending in `-Setup-win-x64.exe` |
-| Mac, Linux | coming later |
+| Mac with Apple silicon | the file ending in `-mac-arm64.zip` |
+| Linux, 64-bit | the file ending in `-linux-x64.tar.gz` |
 
 ## Install
 
-Run the installer. It installs for your Windows user only and needs no administrator rights. Windows may ask for confirmation the first time: choose More info, then Run anyway.
+**Windows:** run the installer. It installs for your Windows user only and needs no administrator rights. Windows may ask for confirmation the first time: choose More info, then Run anyway.
+
+**Mac:** unzip the file, open the "VXY LAB" folder and double-click "Start VXY LAB". The first time, macOS may say it cannot check the developer: open System Settings > Privacy & Security, click Open Anyway, and confirm.
+
+**Linux:** unpack the file and run `start-vxy-lab.sh` from the "VXY LAB" folder.
+
+On Mac and Linux there is nothing to install: the folder holds a short READ ME FIRST, and you remove VXY LAB by deleting the folder.
 
 ## What is in this repository
 
-Only this page and the releases. VXY LAB is distributed as the installer attached to each release. The "Source code" archives GitHub adds to every release contain this page only, not the program.
+Only this page and the releases. VXY LAB is distributed as the files attached to each release. The "Source code" archives GitHub adds to every release contain this page only, not the program.
 
 Each release also carries `latest.json`, a small file signed by VEXYOR. VXY LAB reads it to tell you when a newer version is out; it never installs anything by itself.
 
